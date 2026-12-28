@@ -2,7 +2,29 @@
   "BuildSettings": {
     "TutorMoves": "MERGE"
   },
+   "Evolutions": [
+    {
+      "Method": "EVO_LEVEL",
+      "Param": "45",
+      "Species": "SPECIES_ARCANINE"
+    }
+  ],
+  "PerSpecies": {
+    "SPECIES_GROWLITHE": {
+      "Types": [
+        "TYPE_FIRE",
+        "TYPE_FIGHTING"
+      ],
+      "Abilities": [
+        "ABILITY_INTIMIDATE",
+        "ABILITY_FIRE_MANE",
+        "ABILITY_FUR_COAT"
+      ]
+    }
+  },
   "TutorMoves": [
-    "MOVE_HONE_CLAWS"
+    "MOVE_HONE_CLAWS",
+    "MOVE_SWORDS_DANCE",
+    "MOVE_BULK_UP"
   ]
 }
