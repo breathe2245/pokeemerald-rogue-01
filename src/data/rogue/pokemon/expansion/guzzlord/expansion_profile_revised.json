@@ -3,6 +3,18 @@
     "LevelUpMoves": "REPLACE",
     "TutorMoves": "MERGE"
   },
+   "PerSpecies": {
+    "SPECIES_GUZZLORD": {
+      "BaseStats": {
+        "HP": 167,
+        "Attack": 151,
+        "Defense": 109,
+        "Speed": 17,
+        "SpAttack": 53,
+        "SpDefense": 73
+      }
+    }
+   }
   "LevelUpMoves": [
     {
       "Move": "MOVE_BELCH",
@@ -85,6 +97,12 @@
     "MOVE_DRAGON_RUSH",
     "MOVE_SUCKER_PUNCH",
     "MOVE_PARTING_SHOT",
+    "MOVE_SWORDS_DANCE",
+    "MOVE_BULK_UP",
+    "MOVE_IRON_DEFENSE",
+    "MOVE_RECOVER",
+    "MOVE_FLARE_BLITZ",
+    "MOVE_SUPERPOWER",
     "MOVE_PURSUIT"
   ]
 }
