@@ -127,7 +127,9 @@
   ],
   "TutorMoves": [
     "MOVE_DUAL_WINGBEAT",
-    "MOVE_FOCUS_BLAST"
+    "MOVE_FOCUS_BLAST",
+    "MOVE_BLIZZARD",
+    "MOVE_THUNDER"
   ],
   "CompetitiveSets": [
     {
