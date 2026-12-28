@@ -4,6 +4,11 @@
   },
   "PerSpecies": {
     "SPECIES_PIDGEOTTO": {
+      "Abilities": [
+        "ABILITY_TANGLED_FEET",
+        "ABILITY_SCRAPPY",
+        "ABILITY_GALE_WINGS"
+      ],
       "BaseStats": {
         "HP": 63,
         "Attack": 50,
