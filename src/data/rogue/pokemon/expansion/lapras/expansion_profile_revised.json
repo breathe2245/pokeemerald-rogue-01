@@ -1,0 +1,25 @@
+{
+  "BuildSettings": {
+    "TutorMoves": "MERGE"
+  },
+  "PerSpecies": {
+      "SPECIES_LAPRAS": {
+        "Abilities": [
+          "ABILITY_DRIZZLE",
+          "ABILITY_SNOW_WARNING",
+          "ABILITY_ICE_SCALES"
+        ],
+        "BaseStats": {
+          "HP": 130,
+          "Attack": 55,
+          "Defense": 95,
+          "Speed": 60,
+          "SpAttack": 115,
+          "SpDefense": 100
+        }
+      }
+    },
+    "TutorMoves": [
+    "MOVE_RECOVER"
+  ]
+}
