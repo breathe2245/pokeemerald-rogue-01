@@ -8,14 +8,27 @@
     "SPECIES_LUXRAY": {
       "Types": [
         "TYPE_ELECTRIC",
-        "TYPE_DARK"
-      ]
+        "TYPE_FAIRY"
+      ],
+      "Abilities": [
+        "ABILITY_STRONG_JAW",
+        "ABILITY_SHEER_FORCE",
+        "ABILITY_FAIRY_AURA"
+      ],
+      "BaseStats": {
+        "HP": 95,
+        "Attack": 130,
+        "Defense": 85,
+        "Speed": 135,
+        "SpAttack": 70,
+        "SpDefense": 85
+      }
     }
   },
   "LevelUpMoves": [
     {
-      "Move": "MOVE_SUCKER_PUNCH",
-      "Level": 0
+      "Move": "MOVE_SPIRIT_BREAK",
+      "Level": 1
     },
     {
       "Move": "MOVE_SUCKER_PUNCH",
@@ -100,6 +113,11 @@
   ],
   "TutorMoves": [
     "MOVE_DARK_PULSE",
+    "MOVE_CLOSE_COMBAT",
+    "MOVE_SWORDS_DANCE",
+    "MOVE_EARTHQUAKE",
+    "MOVE_JAW_LOCK",
+    "MOVE_RECOVER",
     "MOVE_NASTY_PLOT"
   ],
   "CompetitiveSets": [
