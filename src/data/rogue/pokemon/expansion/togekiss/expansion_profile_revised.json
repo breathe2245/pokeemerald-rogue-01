@@ -14,8 +14,8 @@
         "HP": 95,
         "Attack": 50,
         "Defense": 95,
-        "Speed": 80,
-        "SpAttack": 120,
+        "Speed": 110,
+        "SpAttack": 135,
         "SpDefense": 115
       }
     }
