@@ -1,14 +1,23 @@
 {
   "BuildSettings": {
-    "LevelUpMoves": "REPLACE"
+    "LevelUpMoves": "REPLACE",
+    "TutorMoves": "MERGE"
   },
   "PerSpecies": {
     "SPECIES_SLAKING": {
       "Abilities": [
-        "ABILITY_TRUANT",
-        "ABILITY_NONE",
-        "ABILITY_SLOW_START"
-      ]
+        "ABILITY_COMATOSE",
+        "ABILITY_SCRAPPY",
+        "ABILITY_SIMPLE"
+      ],
+      "BaseStats": {
+        "HP": 150,
+        "Attack": 160,
+        "Defense": 100,
+        "Speed": 60,
+        "SpAttack": 65,
+        "SpDefense": 65
+      }
     }
   },
   "LevelUpMoves": [
@@ -100,5 +109,11 @@
       "Move": "MOVE_HAMMER_ARM",
       "Level": 62
     }
+  ],
+  "TutorMoves": [
+    "MOVE_RETURN",
+    "MOVE_FRUSTRATION",
+    "MOVE_IRON_DEFENSE",
+    "MOVE_CLOSE_COMBAT"
   ]
 }
