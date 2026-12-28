@@ -10,7 +10,7 @@
         "ABILITY_CURSED_BODY",
         "ABILITY_NO_GUARD",
         "ABILITY_LEVITATE"
-      ]
+      ],
       "BaseStats": {
         "HP": 80,
         "Attack": 45,
