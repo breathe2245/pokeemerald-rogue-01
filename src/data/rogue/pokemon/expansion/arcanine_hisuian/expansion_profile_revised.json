@@ -22,7 +22,7 @@
   },
   "LevelUpMoves": [
     {
-      "MOVE_VICTORY_DANCE",
+      "Move": "MOVE_VICTORY_DANCE",
       "Level": 1
     }
   ],
