@@ -1,6 +1,5 @@
 {
   "BuildSettings": {
-    "LevelUpMoves": "MERGE",
     "TutorMoves": "MERGE"
   },
    "PerSpecies": {
