@@ -4,9 +4,43 @@
     "TutorMoves": "MERGE",
     "CompetitiveSets": "MERGE"
   },
+  "PerSpecies": {
+    "SPECIES_ALAKAZAM": {
+      "Types": [
+        "TYPE_PSYCHIC",
+        "TYPE_STEEL"
+      ],
+      "Abilities": [
+        "ABILITY_TRACE",
+        "ABILITY_STEELWORKER",
+        "ABILITY_MAGIC_GUARD"
+      ]
+      "BaseStats": {
+        "HP": 75,
+        "Attack": 45,
+        "Defense": 65,
+        "Speed": 120,
+        "SpAttack": 135,
+        "SpDefense": 115
+      }
+    },
+    "SPECIES_ALAKAZAM_MEGA": {
+      "Types": [
+        "TYPE_PSYCHIC",
+        "TYPE_STEEL"
+      ],
+      "BaseStats": {
+        "HP": 75,
+        "Attack": 45,
+        "Defense": 85,
+        "Speed": 150,
+        "SpAttack": 175,
+        "SpDefense": 125
+      }
+    },
   "LevelUpMoves": [
     {
-      "Move": "MOVE_KINESIS",
+      "Move": "MOVE_TACHYON_CUTTER",
       "Level": 0
     },
     {
@@ -79,7 +113,9 @@
     }
   ],
   "TutorMoves": [
-    "MOVE_CHARGE_BEAM"
+    "MOVE_CHARGE_BEAM",
+    "MOVE_FLASH_CANNON",
+    "MOVE_STEEL_BEAM"
   ],
   "CompetitiveSets": [
     {
