@@ -1,7 +1,25 @@
 {
   "BuildSettings": {
     "LevelUpMoves": "REPLACE",
+    "TutorMoves": "MERGE",
     "CompetitiveSets": "MERGE"
+  },
+  "PerSpecies": {
+    "SPECIES_SPIRITOMB": {
+      "Abilities": [
+        "ABILITY_CURSED_BODY",
+        "ABILITY_PRANKSTER",
+        "ABILITY_BERSERK"
+      ],
+      "BaseStats": {
+        "HP": 85,
+        "Attack": 35,
+        "Defense": 158,
+        "Speed": 35,
+        "SpAttack": 165,
+        "SpDefense": 122
+      }
+    }
   },
   "LevelUpMoves": [
     {
@@ -64,6 +82,10 @@
       "Move": "MOVE_PARTING_SHOT",
       "Level": 56
     }
+  ],
+  "TutorMoves": [
+    "MOVE_RECOVER",
+    "MOVE_CALM_MIND"
   ],
   "CompetitiveSets": [
     {
