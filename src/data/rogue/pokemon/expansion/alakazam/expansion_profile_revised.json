@@ -37,7 +37,8 @@
         "SpAttack": 175,
         "SpDefense": 125
       }
-    },
+    }
+  }
   "LevelUpMoves": [
     {
       "Move": "MOVE_TACHYON_CUTTER",
