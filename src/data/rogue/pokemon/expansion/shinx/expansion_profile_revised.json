@@ -3,6 +3,34 @@
     "LevelUpMoves": "REPLACE",
     "CompetitiveSets": "MERGE"
   },
+  "Evolutions": [
+    {
+      "Method": "EVO_LEVEL",
+      "Param": "30",
+      "Species": "SPECIES_LUXIO"
+    }
+  ],
+  "PerSpecies": {
+    "SPECIES_SHINX": {
+      "Types": [
+        "TYPE_ELECTRIC",
+        "TYPE_FAIRY"
+      ],
+      "Abilities": [
+        "ABILITY_STRONG_JAW",
+        "ABILITY_SHEER_FORCE",
+        "ABILITY_FAIRY_AURA"
+      ],
+      "BaseStats": {
+        "HP": 50,
+        "Attack":65,
+        "Defense": 45,
+        "Speed": 55,
+        "SpAttack": 40,
+        "SpDefense": 45
+      }
+    }
+  },
   "LevelUpMoves": [
     {
       "Move": "MOVE_TACKLE",
