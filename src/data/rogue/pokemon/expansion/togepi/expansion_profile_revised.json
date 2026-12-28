@@ -4,6 +4,30 @@
     "TutorMoves": "MERGE",
     "CompetitiveSets": "MERGE"
   },
+  "Evolutions": [
+    {
+      "Method": "EVO_LEVEL",
+      "Param": "30",
+      "Species": "SPECIES_TOGETIC"
+    }
+  ],
+  "PerSpecies": {
+    "SPECIES_TOGEPI": {
+      "Abilities": [
+        "ABILITY_SERENE_GRACE",
+        "ABILITY_AERILATE",
+        "ABILITY_MAGIC_GUARD"
+      ],
+      "BaseStats": {
+        "HP": 50,
+        "Attack": 20,
+        "Defense": 80,
+        "Speed": 20,
+        "SpAttack": 40,
+        "SpDefense": 80
+      }
+    }
+  },
   "LevelUpMoves": [
     {
       "Move": "MOVE_GROWL",
