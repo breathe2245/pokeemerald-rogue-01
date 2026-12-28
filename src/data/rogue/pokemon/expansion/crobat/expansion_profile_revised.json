@@ -9,6 +9,10 @@
     "MOVE_QUICK_ATTACK",
     "MOVE_SWORDS_DANCE",
     "MOVE_FRUSTRATION",
+    "MOVE_ACID_SPRAY",
+    "MOVE_MORTAL_SPIN",
+    "MOVE_TRIPLE_AXEL",
+    "MOVE_BARB_BARRAGE",
     "MOVE_RETURN"
   ],
   "PerSpecies": {
