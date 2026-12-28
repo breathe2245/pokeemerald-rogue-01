@@ -3,6 +3,13 @@
     "LevelUpMoves": "REPLACE",
     "TutorMoves": "MERGE"
   },
+  "Evolutions": [
+    {
+      "Method": "EVO_LEVEL",
+      "Param": "30",
+      "Species": "SPECIES_VIGOROTH"
+    }
+  ],
   "PerSpecies": {
     "SPECIES_SLAKOTH": {
       "Abilities": [
