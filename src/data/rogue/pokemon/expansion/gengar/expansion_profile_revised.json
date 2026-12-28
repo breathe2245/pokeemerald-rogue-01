@@ -1,20 +1,39 @@
 {
   "BuildSettings": {
     "LevelUpMoves": "REPLACE",
+    "TutorMoves": "MERGE",
     "CompetitiveSets": "REPLACE"
   },
   "PerSpecies": {
     "SPECIES_GENGAR": {
       "Abilities": [
         "ABILITY_CURSED_BODY",
-        "ABILITY_NONE",
+        "ABILITY_NO_GUARD",
         "ABILITY_LEVITATE"
       ]
+      "BaseStats": {
+        "HP": 80,
+        "Attack": 45,
+        "Defense": 85,
+        "Speed": 115,
+        "SpAttack": 135,
+        "SpDefense": 95
+      }
+    },
+    "SPECIES_GENGAR_MEGA": {
+      "BaseStats": {
+        "HP": 80,
+        "Attack": 45,
+        "Defense": 110,
+        "Speed": 130,
+        "SpAttack": 170,
+        "SpDefense": 120
+      }
     },
     "SPECIES_GENGAR_GIGANTAMAX": {
       "Abilities": [
         "ABILITY_CURSED_BODY",
-        "ABILITY_NONE",
+        "ABILITY_NO_GUARD",
         "ABILITY_LEVITATE"
       ]
     }
@@ -96,6 +115,10 @@
       "Move": "MOVE_NIGHTMARE",
       "Level": 61
     }
+  ],
+  "TutorMoves": [
+    "MOVE_INFERNO",
+    "MOVE_BLIZZARD"
   ],
   "CompetitiveSets": [
     {
