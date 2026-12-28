@@ -23,23 +23,23 @@
   "LevelUpMoves": [
     {
       "Move": "MOVE_DRILL_RUN",
-      "Level": 0
+      "Level": 
     },
     {
       "Move": "MOVE_SUPERPOWER",
-      "Level": 0
+      "Level": 1
     },
     {
       "Move": "MOVE_CHIP_AWAY",
-      "Level": 0
+      "Level": 1
     },
     {
       "Move": "MOVE_THRASH",
-      "Level": 0
+      "Level": 1
     },
     {
       "Move": "MOVE_BANEFUL_BUNKER",
-      "Level": 0
+      "Level": 1
     },
     {
       "Move": "MOVE_POISON_STING",
