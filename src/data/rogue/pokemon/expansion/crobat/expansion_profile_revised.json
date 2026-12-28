@@ -1,0 +1,35 @@
+{
+  "BuildSettings": {
+    "TutorMoves": "MERGE"
+  },
+  "TutorMoves": [
+    "MOVE_CLOSE_COMBAT",
+    "MOVE_RAPID_SPIN",
+    "MOVE_GUNK_SHOT",
+    "MOVE_QUICK_ATTACK",
+    "MOVE_SWORDS_DANCE",
+    "MOVE_FRUSTRATION",
+    "MOVE_ACID_SPRAY",
+    "MOVE_MORTAL_SPIN",
+    "MOVE_TRIPLE_AXEL",
+    "MOVE_BARB_BARRAGE",
+    "MOVE_RETURN"
+  ],
+  "PerSpecies": {
+    "SPECIES_CROBAT": {
+      "Abilities": [
+        "ABILITY_MERCILESS",
+        "ABILITY_TECHNICIAN",
+        "ABILITY_AERILATE"
+      ],
+      "BaseStats": {
+        "HP": 85,
+        "Attack": 90,
+        "Defense": 80,
+        "Speed": 130,
+        "SpAttack": 90,
+        "SpDefense": 80
+      }
+    }
+  }
+}
