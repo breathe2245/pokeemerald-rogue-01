@@ -1,14 +1,23 @@
 {
   "BuildSettings": {
-    "LevelUpMoves": "REPLACE"
+    "LevelUpMoves": "REPLACE",
+    "TutorMoves": "MERGE"
   },
   "PerSpecies": {
     "SPECIES_SLAKOTH": {
       "Abilities": [
-        "ABILITY_TRUANT",
-        "ABILITY_NONE",
-        "ABILITY_SLOW_START"
-      ]
+        "ABILITY_COMATOSE",
+        "ABILITY_SCRAPPY",
+        "ABILITY_SIMPLE"
+      ],
+      "BaseStats": {
+        "HP": 70,
+        "Attack": 70,
+        "Defense": 60,
+        "Speed": 30,
+        "SpAttack": 35,
+        "SpDefense": 35
+      }
     }
   },
   "LevelUpMoves": [
@@ -64,5 +73,10 @@
       "Move": "MOVE_DOUBLE_EDGE",
       "Level": 45
     }
+  ],
+  "TutorMoves": [
+    "MOVE_RETURN",
+    "MOVE_FRUSTRATION",
+    "MOVE_IRON_DEFENSE"
   ]
 }
