@@ -2,6 +2,34 @@
   "BuildSettings": {
     "LevelUpMoves": "REPLACE"
   },
+  "Evolutions": [
+    {
+      "Method": "EVO_LEVEL",
+      "Param": "55",
+      "Species": "SPECIES_LUXRAY"
+    }
+  ],
+  "PerSpecies": {
+    "SPECIES_LUXIO": {
+      "Types": [
+        "TYPE_ELECTRIC",
+        "TYPE_FAIRY"
+      ],
+      "Abilities": [
+        "ABILITY_STRONG_JAW",
+        "ABILITY_SHEER_FORCE",
+        "ABILITY_FAIRY_AURA"
+      ],
+      "BaseStats": {
+        "HP": 65,
+        "Attack": 95,
+        "Defense": 60,
+        "Speed": 80,
+        "SpAttack": 60,
+        "SpDefense": 60
+      }
+    }
+  },
   "LevelUpMoves": [
     {
       "Move": "MOVE_TACKLE",
