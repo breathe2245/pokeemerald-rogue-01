@@ -7,23 +7,33 @@
   "PerSpecies": {
     "SPECIES_STEELIX": {
       "BaseStats": {
-        "HP": 75,
-        "Attack": 105,
-        "Defense": 200,
+        "HP": 110,
+        "Attack": 125,
+        "Defense": 150,
         "Speed": 30,
         "SpAttack": 45,
-        "SpDefense": 65
-      }
+        "SpDefense": 80
+      },
+      "Abilities": [
+        "ABILITY_IRON_BARBS",
+        "ABILITY_ROCKY_PAYLOAD",
+        "ABILITY_SHEER_FORCE"
+      ]
     },
     "SPECIES_STEELIX_MEGA": {
       "BaseStats": {
-        "HP": 75,
-        "Attack": 135,
-        "Defense": 230,
+        "HP": 110,
+        "Attack": 150,
+        "Defense": 200,
         "Speed": 30,
         "SpAttack": 55,
-        "SpDefense": 95
-      }
+        "SpDefense": 105
+      },
+      "Abilities": [
+        "ABILITY_MULTISCALE",
+        "ABILITY_MULTISCALE",
+        "ABILITY_MULTISCALE"
+      ]
     }
   },
   "LevelUpMoves": [
@@ -137,7 +147,8 @@
     }
   ],
   "TutorMoves": [
-    "MOVE_ROCK_CLIMB"
+    "MOVE_ROCK_CLIMB",
+    "MOVE_RECOVER"
   ],
   "CompetitiveSets": [
     {
