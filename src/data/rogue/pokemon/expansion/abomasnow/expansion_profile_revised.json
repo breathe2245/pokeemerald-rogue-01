@@ -5,7 +5,7 @@
   "LevelUpMoves": [
     {
       "Move": "MOVE_RECOVER",
-      "Level": 0
+      "Level": 1
     },
     {
       "Move": "MOVE_ICICLE_CRASH",
@@ -35,8 +35,8 @@
       ],
       "BaseStats": {
         "HP": 125,
-        "Attack": 165,
-        "Defense": 120,
+        "Attack": 170,
+        "Defense": 125,
         "Speed": 20,
         "SpAttack": 60,
         "SpDefense": 150
