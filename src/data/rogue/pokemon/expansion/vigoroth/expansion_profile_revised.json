@@ -1,14 +1,23 @@
 {
   "BuildSettings": {
-    "LevelUpMoves": "REPLACE"
+    "LevelUpMoves": "REPLACE",
+    "TutorMoves": "MERGE"
   },
   "PerSpecies": {
     "SPECIES_VIGOROTH": {
       "Abilities": [
         "ABILITY_VITAL_SPIRIT",
-        "ABILITY_NONE",
-        "ABILITY_SHEER_FORCE"
-      ]
+        "ABILITY_SCRAPPY",
+        "ABILITY_SIMPLE"
+      ],
+      "BaseStats": {
+        "HP": 80,
+        "Attack": 80,
+        "Defense": 70,
+        "Speed": 90,
+        "SpAttack": 50,
+        "SpDefense": 50
+      }
     }
   },
   "LevelUpMoves": [
@@ -76,5 +85,11 @@
       "Move": "MOVE_DOUBLE_EDGE",
       "Level": 49
     }
+  ],
+  "TutorMoves": [
+    "MOVE_RETURN",
+    "MOVE_FRUSTRATION",
+    "MOVE_IRON_DEFENSE",
+    "MOVE_CLOSE_COMBAT"
   ]
 }
