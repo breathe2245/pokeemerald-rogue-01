@@ -1,0 +1,26 @@
+{
+  "BuildSettings": {
+    "TutorMoves": "MERGE"
+  },
+   "PerSpecies": {
+    "SPECIES_XURKITREE": {
+      "Types": [
+        "TYPE_ELECTRIC",
+        "TYPE_FAIRY"
+      ],
+      "BaseStats": {
+        "HP": 83,
+        "Attack": 43,
+        "Defense": 79,
+        "Speed": 83,
+        "SpAttack": 173,
+        "SpDefense": 109
+      }
+    }
+   },
+  "TutorMoves": [
+    "MOVE_AURA_SPHERE",
+    "MOVE_MOONBLAST",
+    "MOVE_PARABOLIC_CHARGE"
+  ]
+}
