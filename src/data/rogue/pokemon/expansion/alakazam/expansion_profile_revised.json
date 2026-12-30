@@ -29,6 +29,11 @@
         "TYPE_PSYCHIC",
         "TYPE_STEEL"
       ],
+      "Abilities": [
+        "ABILITY_STEELWORKER",
+        "ABILITY_STEELWORKER",
+        "ABILITY_STEELWORKER"
+      ],
       "BaseStats": {
         "HP": 75,
         "Attack": 45,
