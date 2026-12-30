@@ -2,6 +2,19 @@
   "BuildSettings": {
     "TutorMoves": "MERGE"
   },
+  "PerSpecies": {
+    "SPECIES_FRAXURE": {
+      "Types": [
+        "TYPE_DRAGON",
+        "TYPE_STEEL"
+      ],
+      "Abilities": [
+        "ABILITY_INTIMIDATE",
+        "ABILITY_MOLD_BREAKER",
+        "ABILITY_SHARPNESS"
+      ]
+    }
+  },
   "TutorMoves": [
     "MOVE_WORK_UP",
     "MOVE_ROCK_CLIMB"
