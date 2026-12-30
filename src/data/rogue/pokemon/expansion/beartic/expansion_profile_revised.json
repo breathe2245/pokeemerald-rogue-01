@@ -16,12 +16,12 @@
         "ABILITY_TOUGH_CLAWS"
       ],
       "BaseStats": {
-        "HP": 105,
-        "Attack": 130,
-        "Defense": 80,
+        "HP": 125,
+        "Attack": 135,
+        "Defense": 95,
         "Speed": 55,
-        "SpAttack": 70,
-        "SpDefense": 80
+        "SpAttack": 50,
+        "SpDefense": 95
       }
     }
   },
@@ -139,11 +139,11 @@
       "Level": 53
     },
     {
-      "Move": "MOVE_THRASH",
+      "Move": "MOVE_ICE_HAMMER",
       "Level": 59
     },
     {
-      "Move": "MOVE_SHEER_COLD",
+      "Move": "MOVE_HEADLONG_RUSH",
       "Level": 66
     },
     {
